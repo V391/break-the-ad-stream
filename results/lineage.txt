@@ -1,0 +1,12 @@
+model  fct_impressions                                               reads  raw_impressions
+model  revenue_daily                                                 reads  revenue_hourly
+model  revenue_hourly                                                reads  fct_impressions
+test   accepted_values_fct_impressions_network__network_a__network_  reads  fct_impressions
+test   accepted_values_revenue_daily_status__provisional__final      reads  revenue_daily
+test   fact_matches_raw                                              reads  raw_impressions, fct_impressions
+test   hourly_matches_fact                                           reads  fct_impressions, revenue_hourly
+test   no_user_id_without_consent                                    reads  raw_impressions
+test   not_null_fct_impressions_impression_id                        reads  fct_impressions
+test   not_null_revenue_daily_revenue_usd                            reads  revenue_daily
+test   not_null_revenue_hourly_event_hour                            reads  revenue_hourly
+test   one_row_per_impression                                        reads  fct_impressions

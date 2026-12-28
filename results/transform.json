@@ -1,0 +1,43 @@
+{
+  "first_build": {
+    "seconds": 7.3,
+    "nodes": 3,
+    "failed": []
+  },
+  "tests_after_first_build": {
+    "seconds": 5.9,
+    "nodes": 9,
+    "failed": []
+  },
+  "exact_every_day": true,
+  "run_with_nothing_new": {
+    "seconds": 6.4,
+    "nodes": 3,
+    "failed": [],
+    "hours_rebuilt": 0,
+    "exact_every_day": true
+  },
+  "late_events_for_day_1": {
+    "seconds": 7.0,
+    "nodes": 3,
+    "failed": [],
+    "events": 1000,
+    "hours_rebuilt": 2,
+    "hours_in_table": 72,
+    "exact_every_day": true
+  },
+  "backfill_of_day_2": {
+    "damage_caught_by": [
+      "hourly_matches_fact"
+    ],
+    "seconds": 7.4,
+    "exact_every_day": true,
+    "other_days_unchanged": true,
+    "tests_after": {
+      "seconds": 7.0,
+      "nodes": 9,
+      "failed": []
+    }
+  },
+  "columns_naming_a_user_in_long_lived_tables": 0
+}

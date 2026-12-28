@@ -1,0 +1,39 @@
+name: ad-stream
+
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.3.1
+    container_name: ad-stream-redpanda
+    command:
+      - redpanda start
+      - --smp 2
+      - --memory 2G
+      - --overprovisioned
+      - --node-id 0
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://127.0.0.1:19092
+    ports:
+      - "127.0.0.1:19092:19092"
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -q 'Healthy:.*true'"]
+      interval: 3s
+      retries: 40
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.8
+    container_name: ad-stream-clickhouse
+    cpus: 4
+    mem_limit: 5g
+    environment:
+      # A local sandbox login. The ports only listen on this machine.
+      CLICKHOUSE_USER: demo
+      CLICKHOUSE_PASSWORD: demo
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
+    ports:
+      - "127.0.0.1:18123:8123"
+    ulimits:
+      nofile: 262144
+    healthcheck:
+      test: ["CMD-SHELL", "clickhouse-client --user demo --password demo -q 'SELECT 1'"]
+      interval: 3s
+      retries: 40

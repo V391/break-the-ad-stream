@@ -1,0 +1,43 @@
+{
+  "messages": 507532,
+  "partitions": 12,
+  "consumers": 4,
+  "keys": {
+    "app": {
+      "busiest_partition_vs_average": 4.45,
+      "quietest_partition_vs_average": 0.14,
+      "seconds_to_load_all": 5.5,
+      "seconds_each_run": [
+        5.5,
+        5.6,
+        5.3
+      ],
+      "messages_per_second": 91963,
+      "copies_on_same_partition_pct": 100.0
+    },
+    "ad unit": {
+      "busiest_partition_vs_average": 2.56,
+      "quietest_partition_vs_average": 0.07,
+      "seconds_to_load_all": 3.3,
+      "seconds_each_run": [
+        3.3,
+        3.0,
+        3.3
+      ],
+      "messages_per_second": 154660,
+      "copies_on_same_partition_pct": 100.0
+    },
+    "impression": {
+      "busiest_partition_vs_average": 1.01,
+      "quietest_partition_vs_average": 0.99,
+      "seconds_to_load_all": 3.7,
+      "seconds_each_run": [
+        3.7,
+        3.7,
+        3.3
+      ],
+      "messages_per_second": 138717,
+      "copies_on_same_partition_pct": 100.0
+    }
+  }
+}

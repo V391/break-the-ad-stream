@@ -1,0 +1,8 @@
+clickhouse-connect==1.14.0
+confluent-kafka==2.16.2
+dbt-clickhouse==1.10.4
+dbt-core==1.12.8
+matplotlib==3.11.2
+numpy==2.5.5
+orjson==3.13.0
+pytest==9.2.0

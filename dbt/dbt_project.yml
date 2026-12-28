@@ -1,0 +1,15 @@
+name: ad_revenue
+version: "1.0"
+profile: ad_revenue
+model-paths: ["models"]
+test-paths: ["tests"]
+
+vars:
+  # Re-read this much already loaded data each run. Two consumers can finish
+  # their inserts out of order, and re-reading is harmless.
+  overlap_seconds: 60
+  # From results/finality.json: missing revenue is under 0.1% by this hour.
+  final_after_hours: 28
+  # Set both to rebuild a range of days: --vars '{backfill_from: ..., backfill_to: ...}'
+  backfill_from: ""
+  backfill_to: ""

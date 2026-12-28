@@ -1,0 +1,32 @@
+{
+  "messages": 3045611,
+  "unique_impressions": 3000000,
+  "copies_in_stream": 45311,
+  "unreadable_in_stream": 300,
+  "unreadable_set_aside": 300,
+  "true_revenue_usd": 14789.16,
+  "revenue_usd": 14789.16,
+  "exact_every_day": true,
+  "live_total_error_pct": 2.2167,
+  "live_total_error_usd": 327.83,
+  "replay": {
+    "window_seconds": 15.8,
+    "messages_in_window": 950000,
+    "error_pct_with_window_lost": -31.214,
+    "missing_usd_with_window_lost": 4616.29,
+    "replay_1": {
+      "seconds": 16.1,
+      "error_pct": 0.0,
+      "exact_every_day": true,
+      "live_total_error_pct": 33.8964
+    },
+    "replay_2": {
+      "seconds": 14.1,
+      "error_pct": 0.0,
+      "exact_every_day": true,
+      "live_total_error_pct": 65.5762
+    }
+  },
+  "user_ids_stored_without_consent": 0,
+  "rows_without_consent": 837731
+}

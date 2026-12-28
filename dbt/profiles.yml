@@ -1,0 +1,12 @@
+ad_revenue:
+  target: local
+  outputs:
+    local:
+      type: clickhouse
+      driver: http
+      host: 127.0.0.1
+      port: "{{ env_var('CLICKHOUSE_PORT', '18123') | int }}"
+      user: demo
+      password: demo
+      schema: "{{ env_var('ADS_DB', 'ads') }}"
+      threads: 4

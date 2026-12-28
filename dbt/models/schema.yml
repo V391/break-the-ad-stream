@@ -1,0 +1,48 @@
+version: 2
+
+sources:
+  - name: stream
+    schema: "{{ env_var('ADS_DB', 'ads') }}"
+    tables:
+      - name: raw_impressions
+        description: Every readable message, one row per impression once merged. Kept 30 days.
+        config:
+          loaded_at_field: ingested_at
+          freshness:
+            warn_after: {count: 5, period: minute}
+            error_after: {count: 15, period: minute}
+        columns:
+          - name: price_cpm_micros
+            description: Winning price per thousand impressions, in millionths of a dollar. Whole numbers, so sums are exact.
+          - name: received_at
+            description: When the event first reached the edge. The gap to event_time is the lateness.
+          - name: hashed_user_id
+            description: Empty when consent is missing. A table constraint refuses the row otherwise.
+
+models:
+  - name: fct_impressions
+    description: One row per production impression. No user ID. Kept 400 days. Read it with FINAL.
+    columns:
+      - name: impression_id
+        data_tests: [not_null]
+      - name: network
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [network_a, network_b, network_c, network_d, network_e, network_f, network_g]
+  - name: revenue_hourly
+    description: Impressions and price by hour, app, ad unit, network and country. Late events rebuild their own hour.
+    columns:
+      - name: event_hour
+        data_tests: [not_null]
+  - name: revenue_daily
+    description: Daily revenue per app, marked provisional or final.
+    columns:
+      - name: revenue_usd
+        description: Sum of price_cpm_micros divided by 1e9 (a millionth of a dollar, per thousand impressions).
+        data_tests: [not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [provisional, final]

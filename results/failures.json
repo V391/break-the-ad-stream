@@ -1,0 +1,218 @@
+{
+  "messages": 253719,
+  "copies_in_stream": 3694,
+  "rate_per_second": 10000,
+  "caught_up_below": 30000,
+  "runs": {
+    "Nothing broken": [
+      {
+        "peak_lag": 22000,
+        "seconds_to_recover": null,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 40000
+      },
+      {
+        "peak_lag": 20000,
+        "seconds_to_recover": null,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 40000
+      },
+      {
+        "peak_lag": 18000,
+        "seconds_to_recover": null,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 40000
+      }
+    ],
+    "Consumer killed after writing, before confirming": [
+      {
+        "peak_lag": 68000,
+        "seconds_to_recover": 0.7,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 6.2076,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 68000
+      },
+      {
+        "peak_lag": 68000,
+        "seconds_to_recover": 0.7,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 6.1988,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 68000
+      },
+      {
+        "peak_lag": 68000,
+        "seconds_to_recover": 0.7,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 6.1988,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 68000
+      }
+    ],
+    "Same kill, but offsets confirmed before writing": [
+      {
+        "peak_lag": 54000,
+        "seconds_to_recover": 0.4,
+        "revenue_error_pct": -4.6699,
+        "revenue_error_usd": -57.44,
+        "exact_every_day": false,
+        "live_total_error_pct": -3.3098,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 53585
+      },
+      {
+        "peak_lag": 54000,
+        "seconds_to_recover": 0.4,
+        "revenue_error_pct": -4.6699,
+        "revenue_error_usd": -57.44,
+        "exact_every_day": false,
+        "live_total_error_pct": -3.3098,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 56000
+      },
+      {
+        "peak_lag": 54000,
+        "seconds_to_recover": 0.3,
+        "revenue_error_pct": -4.6766,
+        "revenue_error_usd": -57.52,
+        "exact_every_day": false,
+        "live_total_error_pct": -3.3186,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 56000
+      }
+    ],
+    "ClickHouse slowed to a tenth of a CPU for 10 s": [
+      {
+        "peak_lag": 58000,
+        "seconds_to_recover": 0.1,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 90000
+      },
+      {
+        "peak_lag": 40000,
+        "seconds_to_recover": 0.0,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 64000
+      },
+      {
+        "peak_lag": 56000,
+        "seconds_to_recover": 0.0,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 90000
+      }
+    ],
+    "ClickHouse killed for 8 s": [
+      {
+        "peak_lag": 112833,
+        "seconds_to_recover": 2.6,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 1,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 100000
+      },
+      {
+        "peak_lag": 113655,
+        "seconds_to_recover": 2.4,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 1,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 100000
+      },
+      {
+        "peak_lag": 114000,
+        "seconds_to_recover": 2.1,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 1.4445,
+        "fetch_pauses": 1,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 100000
+      }
+    ],
+    "60,000 events sent twice": [
+      {
+        "peak_lag": 17678,
+        "seconds_to_recover": null,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 25.2139,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 40000
+      },
+      {
+        "peak_lag": 20000,
+        "seconds_to_recover": null,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 25.2139,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 40000
+      },
+      {
+        "peak_lag": 18000,
+        "seconds_to_recover": null,
+        "revenue_error_pct": 0.0,
+        "revenue_error_usd": 0.0,
+        "exact_every_day": true,
+        "live_total_error_pct": 25.2139,
+        "fetch_pauses": 0,
+        "rebalances": 1,
+        "messages_held_in_memory_peak": 40000
+      }
+    ]
+  }
+}
